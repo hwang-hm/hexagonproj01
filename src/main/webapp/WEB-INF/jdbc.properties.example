@@ -1,0 +1,8 @@
+jdbcdriver=oracle.jdbc.driver.OracleDriver
+jdbcUrl=jdbc:oracle:thin:@34.64.166.106:1521:xe
+dbUser=ID
+dbPass=gprtkrhs0987!@#$
+validationQuery=select 1
+minIdle=3
+maxTotal=30
+poolName=team
